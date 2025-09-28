@@ -1,0 +1,21 @@
+body{
+
+}
+.foto{
+    background-position: center;
+    background-image: url('imagens02/foto.jpg');
+    margin:;
+
+}
+.h1{
+    text-align: center;
+    font-display: Times New Roman;
+    color: black;
+
+}
+.p1{
+    text-align: center;
+}
+.p2{
+    color: blue;
+}
